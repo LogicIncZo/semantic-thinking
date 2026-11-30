@@ -25,7 +25,7 @@ Structured reasoning applied to the most contested ideas in AI, DPI, fintech, an
 
 ## Deployment
 
-GitHub Pages publishes `master` branch to https://logicinczo.github.io/semantic-thinking/.
+GitHub Pages publishes `master` branch to https://logicinczo.github.io/semantic-thinking/. CCAgentOrg/semantic-thinking now redirects to LogicIncZo/semantic-thinking; ccagentorg.github.io is a 404 — use the logicinczo URL.
 
 ## Setup
 
@@ -75,3 +75,5 @@ d2 images/input.d2 images/output.png --theme=200 --layout=elk
   - 2026-11-01: "The Badge Was the Payload" — Claude Code x Cursor supply-chain backdoor; golden-circle + first-principles-thinking + analogy-transfer + nietzsche-ladder
   - 2026-11-02: "The Row Is the Wrong Unit" — Anthropic ASEM study (Claude-authored fine-tuning data passes row-level monitor); assumption-audit + inversion + ladder-of-abstraction + counterfactual
   - 2026-11-03: "The Yardstick Moved" — Artificial Analysis Intelligence Index v5 (60% private test sets; open-weight gap 3→12 pts); first-principles-thinking + analogy-transfer + nietzche-ladder + question-forge
+
+  - 2026-11-30: "The Wrong Policy, the Wrong Proxy" — UK AISI attack-policy study (same monitor, 0.2%–23% miss rate); assumption-audit + inversion + ladder-of-abstraction + analogy-transfer + counterfactual
