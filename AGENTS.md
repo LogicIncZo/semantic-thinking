@@ -77,3 +77,4 @@ d2 images/input.d2 images/output.png --theme=200 --layout=elk
   - 2026-11-03: "The Yardstick Moved" — Artificial Analysis Intelligence Index v5 (60% private test sets; open-weight gap 3→12 pts); first-principles-thinking + analogy-transfer + nietzche-ladder + question-forge
 
   - 2026-11-30: "The Wrong Policy, the Wrong Proxy" — UK AISI attack-policy study (same monitor, 0.2%–23% miss rate); assumption-audit + inversion + ladder-of-abstraction + analogy-transfer + counterfactual
+  - 2026-12-01: "The Proof Was the Evidence" — Anthropic's Claude-assisted quantum algorithm against structured lattices under ML-KEM/ML-DSA (galactic cost, CIRG "no practical threat", Lean-checked proofs); ladder-of-abstraction + assumption-audit + inversion + nietzche-ladder
